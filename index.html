@@ -38,6 +38,10 @@
     li {
       margin: 6px 0;
     }
+    /* Use !important only when styles conflict, sometimes on the outermost element. */
+    section > h2::before {
+      content: "• ";
+    }
     footer {
       text-align: center;
       color: #555;

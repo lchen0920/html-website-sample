@@ -63,15 +63,21 @@
   <header>
     <h1>Maple Club</h1>
     <p>A sample club website. This club is not real.</p>
+    <button id="menuButton" type="button">Menu</button>
+    <nav id="menuLinks" hidden>
+      <a href="#about">About us</a> |
+      <a href="#courses">Courses</a> |
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main>
-    <section>
+    <section id="about">
       <h2>About us</h2>
       <p>We help members learn new skills and meet new people.</p>
     </section>
 
-    <section>
+    <section id="courses">
       <h2>Courses</h2>
       <ul>
         <li>Swimming for kids</li>
@@ -80,7 +86,7 @@
       </ul>
     </section>
 
-    <section>
+    <section id="contact">
       <h2>Contact</h2>
       <p>Email: hello@example.com</p>
     </section>
@@ -89,5 +95,12 @@
   <footer>
     <p>Sample website for learning. No real club, no client data.</p>
   </footer>
+  <script>
+    // Show or hide the menu links when the button is clicked.
+    document.getElementById("menuButton").addEventListener("click", function () {
+      var links = document.getElementById("menuLinks");
+      links.hidden = !links.hidden;
+    });
+  </script>
 </body>
 </html>
